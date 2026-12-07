@@ -3,4 +3,5 @@ description: "Shared root namespace for Microsoft documents."
 homepage: "https://rule.codes"
 readme:
   family: E
+embedded-target: Microsoft
 layer: standards
