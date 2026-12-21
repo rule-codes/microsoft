@@ -1,7 +1,30 @@
 # microsoft
 
-Shared root namespace for Microsoft documents. It declares `Microsoft` and nothing else; a package named `microsoft-x` extends it with `Microsoft.X`.
+Shared root namespace for Microsoft documents.
 
-## Laws
+Class: standard.
 
-- `Microsoft` is an uninhabited namespace. A package named `microsoft-x` declares `Microsoft.X` beneath it and depends on this package.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/microsoft", branch: "main")`
+- `.product(name: "Microsoft", package: "microsoft")`
+
+## Products
+
+- `Microsoft` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Microsoft
+
+- `Microsoft` (enum)
