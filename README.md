@@ -1,4 +1,4 @@
-# microsoft
+# microsoft-publications
 
 Shared root namespace for Microsoft documents.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/microsoft", branch: "main")`
-- `.product(name: "Microsoft", package: "microsoft")`
+- `.package(url: "https://github.com/rule-codes/microsoft-publications", branch: "main")`
+- `.product(name: "Microsoft", package: "microsoft-publications")`
 
 ## Products
 
